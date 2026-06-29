@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Horlogerie Bijouterie Demaret à Wavre</title>
+<meta name="description" content="Contactez l'Horlogerie Bijouterie Demaret, Place A. Bosch 11 à 1300 Wavre. Tél. +32 (0)10 22 69 53. Ouvert du lundi au samedi de 9h à 18h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a href="index.html" class="brand"><span class="brand__name">Demaret</span><span class="brand__sub">Horlogerie · Bijouterie</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="bijouterie.html">Bijouterie</a>
+      <a href="horlogerie.html">Horlogerie</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <a href="tel:+3210226953" class="header__tel"><span class="ico">✆</span> +32 (0)10 22 69 53</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO PAGE -->
+<section class="hero" style="min-height:46vh;">
+  <div class="hero__bg" style="background-image:url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80')"></div>
+  <div class="wrap"><div class="hero__inner">
+    <span class="hero__since">Contact</span>
+    <h1>Passez nous voir<br>à <em>Wavre</em></h1>
+    <p>Une question, un projet de bijou, une montre à réparer ? Nous sommes à votre écoute du lundi au samedi.</p>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+  <div class="wrap contact-grid">
+    <!-- Infos -->
+    <div class="reveal">
+      <span class="eyebrow">Nos coordonnées</span>
+      <h2>La boutique</h2>
+      <div class="rule"></div>
+      <div class="info-line"><span class="ico">⌖</span><div><h4>Adresse</h4><p>Place A. Bosch 11<br>1300 Wavre, Belgique</p></div></div>
+      <div class="info-line"><span class="ico">✆</span><div><h4>Téléphone</h4><a href="tel:+3210226953">+32 (0)10 22 69 53</a></div></div>
+      <div class="info-line"><span class="ico">✉</span><div><h4>Email</h4><a href="mailto:horlogeriebijouterie.demaret@gmail.com">horlogeriebijouterie.demaret@gmail.com</a></div></div>
+      <div class="info-line"><span class="ico">◷</span><div><h4>Horaires</h4><p>Du lundi au samedi<br>9h00 – 18h00</p></div></div>
+      <div class="info-line"><span class="ico">§</span><div><h4>TVA</h4><p>BE0401 484 384</p></div></div>
+      <div class="map-embed" style="margin-top:14px;">
+        <iframe src="https://www.google.com/maps?q=Place%20A.%20Bosch%2011,%201300%20Wavre,%20Belgique&output=embed" title="Carte — Place A. Bosch 11, 1300 Wavre" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <!-- Formulaire -->
+    <div class="reveal">
+      <span class="eyebrow">Écrivez-nous</span>
+      <h2>Un message, un devis ?</h2>
+      <div class="rule"></div>
+      <form data-demo>
+        <div class="field"><label for="nom">Nom</label><input type="text" id="nom" name="nom" placeholder="Votre nom" required></div>
+        <div class="grid grid-2" style="gap:18px;">
+          <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="vous@email.be" required></div>
+          <div class="field"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel" placeholder="0470 00 00 00"></div>
+        </div>
+        <div class="field"><label for="sujet">Sujet</label>
+          <select id="sujet" name="sujet">
+            <option>Création / transformation de bijou</option>
+            <option>Réparation montre ou bijou</option>
+            <option>Achat d'or / de diamants</option>
+            <option>Expertise / évaluation</option>
+            <option>Disponibilité d'une montre</option>
+            <option>Autre demande</option>
+          </select>
+        </div>
+        <div class="field"><label for="msg">Message</label><textarea id="msg" name="msg" placeholder="Décrivez votre besoin…"></textarea></div>
+        <button type="submit" class="btn btn--or" style="width:100%;">Envoyer ma demande</button>
+        <p class="form-feedback" style="display:none; margin-top:16px; color:var(--or-fonce); font-weight:600;"></p>
+        <p class="form-note">Démonstration : ce formulaire sera relié à votre boîte mail lors de la mise en ligne.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a href="index.html" class="brand"><span class="brand__name">Demaret</span><span class="brand__sub">Horlogerie · Bijouterie</span></a>
+      <p style="margin-top:18px; max-width:320px;">Maison familiale de bijouterie-horlogerie à Wavre depuis 1954. Vente, création, réparation et expertise.</p>
+    </div>
+    <div><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="bijouterie.html">Bijouterie</a></li><li><a href="horlogerie.html">Horlogerie</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Boutique</h4><ul><li>Place A. Bosch 11<br>1300 Wavre, Belgique</li><li><a href="tel:+3210226953">+32 (0)10 22 69 53</a></li><li><a href="mailto:horlogeriebijouterie.demaret@gmail.com">horlogeriebijouterie.demaret@gmail.com</a></li><li>Lun – Sam · 9h00 – 18h00</li></ul></div>
+  </div>
+  <div class="wrap footer__bottom"><span>© <span data-year>2026</span> Horlogerie Bijouterie Demaret · TVA BE0401 484 384</span><span>Maquette de démonstration — textes &amp; visuels à personnaliser</span></div>
+</footer>
+
+<a href="tel:+3210226953" class="fab-call" aria-label="Appeler">✆</a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
